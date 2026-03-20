@@ -1,0 +1,9 @@
+﻿npm ERR! code ENOENT
+npm ERR! syscall lstat
+npm ERR! path C:\Users\kushw\AppData\Roaming\npm
+npm ERR! errno -4058
+npm ERR! enoent ENOENT: no such file or directory, lstat 'C:\Users\kushw\AppData\Roaming\npm'
+npm ERR! enoent This is related to npm not being able to find a file.
+npm ERR! enoent 
+
+npm ERR! A complete log of this run can be found in: C:\Users\kushw\AppData\Local\npm-cache\_logs\2026-03-19T16_08_21_392Z-debug-0.log
